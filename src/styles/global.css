@@ -1,0 +1,50 @@
+:root {
+  --color-bg-light: #e3e3ef;
+  --color-bg-dark: #323554;
+  --color-text-light: #818086;
+  --color-text-dark: #fafef6;
+  --color-accent: #be3afe;
+  --color-accent-text: #ffb2ff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+body {
+  background: var(--color-bg-light);
+  color: var(--color-text-light);
+  font-family: 'Work Sans', -apple-system, 'Segoe UI', Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Remove border-radius global em interativos */
+button,
+input,
+a,
+select,
+textarea {
+  border-radius: 0;
+}
+
+/* Focus ring global (VoiceBox adaptado) */
+*:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--color-bg-light), 0 0 0 4px var(--color-bg-dark);
+}
+
+/* Tipografia de headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Archivo Black', Impact, 'Arial Black', sans-serif;
+}
