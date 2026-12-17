@@ -17,7 +17,7 @@ export default function Navbar() {
     setMobileOpen(false);
   };
 
-  // Detecta scroll para sombra/borda opcional (mantém flat, só reforça borda)
+  // Detecta scroll para reforçar borda inferior (mantém flat)
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 4);
     window.addEventListener('scroll', onScroll, { passive: true });

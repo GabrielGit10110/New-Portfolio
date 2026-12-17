@@ -47,3 +47,13 @@ next-env.d.ts
 .turbo
 .swc
 .aider*
+
+node_modules/
+dist/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.ico
+*.woff
+*.woff2
