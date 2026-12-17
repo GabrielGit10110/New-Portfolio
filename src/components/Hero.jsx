@@ -3,21 +3,32 @@ import heroImage from '../assets/hero.png';
 import './Hero.css';
 
 export default function Hero() {
-  const { hero } = portfolio;
+  const {
+    name = 'Gabriel Silva',
+    role = 'Software Engineer',
+    bio = '',
+    headline = '',
+    overline = 'SOFTWARE ENGINEER / JAVA & KOTLIN',
+    ctaPrimary = { label: 'VIEW PROJECTS', href: '#projects' },
+    ctaSecondary = { label: 'CONTACT', href: 'mailto:gabriel.silva@email.com' },
+    imageAlt = 'Gabriel Silva — Software Engineer'
+  } = portfolio;
+
+  const title = headline || `${name} — ${role}`;
 
   return (
     <section id="hero" className="hero">
       <div className="hero__grid">
         <div className="hero__content">
-          <p className="hero__overline">{hero.overline}</p>
-          <h1 className="hero__title">{hero.title}</h1>
-          <p className="hero__description">{hero.description}</p>
+          <p className="hero__overline">{overline}</p>
+          <h1 className="hero__title">{title.toUpperCase()}</h1>
+          <p className="hero__description">{bio}</p>
           <div className="hero__cta-group">
-            <a href={hero.ctaPrimary.href} className="hero__btn hero__btn--primary">
-              {hero.ctaPrimary.label}
+            <a href={ctaPrimary.href} className="hero__btn hero__btn--primary">
+              {ctaPrimary.label}
             </a>
-            <a href={hero.ctaSecondary.href} className="hero__btn hero__btn--secondary">
-              {hero.ctaSecondary.label}
+            <a href={ctaSecondary.href} className="hero__btn hero__btn--secondary">
+              {ctaSecondary.label}
             </a>
           </div>
         </div>
@@ -25,7 +36,7 @@ export default function Hero() {
           <figure className="hero__figure">
             <img
               src={heroImage}
-              alt={hero.imageAlt}
+              alt={imageAlt}
               className="hero__image"
             />
             <figcaption className="hero__caption">FIG. 01 — BUILD & DEPLOY</figcaption>

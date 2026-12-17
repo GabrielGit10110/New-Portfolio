@@ -1,0 +1,267 @@
+.projects-section {
+  background-color: #323554;
+  color: #fafef6;
+  padding: 64px 24px;
+}
+
+@media (min-width: 1025px) {
+  .projects-section {
+    padding: 96px 24px;
+  }
+}
+
+.projects-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* Cabeçalho da seção */
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 2px solid #fafef6;
+  padding-bottom: 12px;
+  margin-bottom: 32px;
+}
+
+.projects-title {
+  font-family: 'Archivo Black', Impact, 'Arial Black', sans-serif;
+  font-size: clamp(24px, 4vw, 32px);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: #fafef6;
+  margin: 0;
+}
+
+.projects-subtitle {
+  font-family: 'Work Sans', -apple-system, 'Segoe UI', Helvetica, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #818086;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 60%;
+}
+
+@media (max-width: 768px) {
+  .projects-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .projects-subtitle {
+    max-width: 100%;
+  }
+}
+
+/* Estado vazio */
+.projects-empty {
+  text-align: center;
+  padding: 64px 24px;
+  color: #818086;
+  font-family: 'Work Sans', -apple-system, 'Segoe UI', Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+.projects-empty code {
+  background: #e3e3ef;
+  color: #323554;
+  padding: 4px 8px;
+  font-family: 'Space Mono', 'Courier New', Consolas, monospace;
+  font-size: 14px;
+}
+
+/* Grid de projetos */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  align-items: start;
+}
+
+@media (max-width: 1024px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .projects-section {
+    padding: 48px 16px;
+  }
+}
+
+/* Card de projeto */
+.project-card {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Imagem do projeto */
+.project-image-wrapper {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  border: 2px solid #fafef6;
+  border-radius: 0;
+  overflow: hidden;
+  margin-bottom: 16px;
+  background-color: #818086;
+  transition: border-color 0.2s ease;
+}
+
+.project-card:hover .project-image-wrapper {
+  border-color: #be3afe;
+}
+
+.project-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.1);
+  transition: filter 0.3s ease;
+  display: block;
+}
+
+.project-card:hover .project-image {
+  filter: grayscale(0%) contrast(1.1);
+}
+
+.project-image-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e3e3ef;
+  font-family: 'Work Sans', -apple-system, 'Segoe UI', Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background-color: #818086;
+}
+
+/* Conteúdo do card */
+.project-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Overline de tecnologias */
+.project-tech {
+  font-family: 'Work Sans', -apple-system, 'Segoe UI', Helvetica, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #be3afe;
+  margin: 0 0 8px 0;
+  line-height: 1.4;
+}
+
+/* Título do projeto */
+.project-title {
+  font-family: 'Archivo Black', Impact, 'Arial Black', sans-serif;
+  font-size: clamp(20px, 2.5vw, 22px);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: #fafef6;
+  margin: 0 0 12px 0;
+  transition: color 0.2s ease;
+}
+
+.project-title a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.project-title a:hover,
+.project-title a:focus {
+  color: #be3afe;
+  outline: none;
+}
+
+.project-title a:focus-visible {
+  outline: 2px solid #e3e3ef;
+  outline-offset: 2px;
+}
+
+/* Descrição */
+.project-description {
+  font-family: 'Work Sans', -apple-system, 'Segoe UI', Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #818086;
+  margin: 0 0 16px 0;
+  flex: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Links do rodapé */
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.project-link {
+  font-family: 'Work Sans', -apple-system, 'Segoe UI', Helvetica, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #fafef6;
+  text-decoration: none;
+  border-bottom: 2px solid #be3afe;
+  padding-bottom: 2px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.project-link:hover,
+.project-link:focus {
+  color: #be3afe;
+  border-bottom-color: #be3afe;
+  outline: none;
+}
+
+.project-link:focus-visible {
+  outline: 2px solid #e3e3ef;
+  outline-offset: 2px;
+  border-radius: 0;
+}
+
+/* Garantir que não há border-radius ou box-shadow em nenhum elemento */
+.projects-section *,
+.projects-section *::before,
+.projects-section *::after {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}

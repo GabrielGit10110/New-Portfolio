@@ -1,6 +1,6 @@
 # New-Portfolio
 > This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
-> skeletree · map≈228 tok · ~98% smaller
+> skeletree · map≈247 tok · ~98% smaller
 
 ## Deps
 node: react, react-dom | dev: @types/react, @types/react-dom, @vitejs/devtools, @vitejs/devtools-rolldown, @vitejs/devtools-vite, @vitejs/plugin-react, oxlint, vite
@@ -8,15 +8,18 @@ node: react, react-dom | dev: @types/react, @types/react-dom, @vitejs/devtools, 
 ## Tree
 ```
 New-Portfolio/
+  docs/
+    REFERENCE.md
   public/
     favicon.svg
     icons.svg
   src/
     assets/
-      hero.png
       react.svg
       vite.svg
     components/
+      Hero.css
+      Hero.jsx
       Navbar.css
       Navbar.jsx
     data/
@@ -39,6 +42,9 @@ New-Portfolio/
 
 src/App.jsx
 - App()
+
+src/components/Hero.jsx
+- Hero()
 
 src/components/Navbar.jsx
 - Navbar()
