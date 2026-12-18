@@ -3,6 +3,7 @@ import socketImg from '../assets/sockets_java.png';
 import guaraninImg from '../assets/guaranin.png';
 import todoImg from '../assets/todolist.png';
 import shitCounterImg from '../assets/shitcounter.png';
+import portfolioImg from '../assets/portfolio.png';
 
 export const portfolio = {
   name: 'Gabriel Silva',
@@ -73,7 +74,7 @@ export const portfolio = {
       tech: ['React', 'Vite', 'CSS', 'Design System'],
       github: 'https://github.com/GabrielGit10110/New-Portfolio',
       demo: '',
-      image: ''
+      image: portfolioImg
     }
   ]
 };
