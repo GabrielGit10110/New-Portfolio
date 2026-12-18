@@ -50,10 +50,4 @@ next-env.d.ts
 
 node_modules/
 dist/
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.ico
-*.woff
-*.woff2
+

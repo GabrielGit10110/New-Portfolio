@@ -1,4 +1,8 @@
 import farmaciaImg from '../assets/farmacia.png';
+import socketImg from '../assets/sockets_java.png';
+import guaraninImg from '../assets/guaranin.png';
+import todoImg from '../assets/todolist.png';
+import shitCounterImg from '../assets/shitcounter.png';
 
 export const portfolio = {
   name: 'Gabriel Silva',
@@ -19,6 +23,15 @@ export const portfolio = {
   projects: [
     {
       id: 1,
+      title: 'GUARANIN API (TCC)',
+      description: 'REST API built with Kotlin and Spring Boot to combat digital addiction. JWT + Spring Security auth, user/mascot/app/URL management, usage history and goals, MySQL and Redis persistence, Swagger/OpenAPI docs.',
+      tech: ['Kotlin', 'Spring Boot', 'Spring Security', 'JWT', 'MySQL', 'Redis'],
+      github: 'https://github.com/Biel314/Guaranin',
+      demo: '',
+      image: guaraninImg
+    },
+    {
+      id: 2,
       title: 'ACADEMIC PHARMACY SYSTEM',
       description: 'Desktop CRUD system built with Java and JavaFX for managing a pharmacy\'s academic records. Full interface, validation, and persistence layer.',
       tech: ['Java', 'JavaFX', 'CRUD', 'Desktop'],
@@ -27,22 +40,13 @@ export const portfolio = {
       image: farmaciaImg 
     },
     {
-      id: 2,
+      id: 3,
       title: 'SOCKET PROGRAMMING LAB',
       description: 'Java socket experiments covering four network scenarios — connection handling, message exchange, and concurrency behavior.',
       tech: ['Java', 'Sockets', 'TCP', 'Concurrency'],
       github: 'https://github.com/GabrielGit10110/SocketsWithJava',
       demo: '',
-      image: ''
-    },
-    {
-      id: 3,
-      title: 'DATABASE LAB PROJECT',
-      description: 'Relational database project developed as a team: schema modeling, SQL queries, and data integrity for an academic scenario.',
-      tech: ['SQL', 'Relational Model', 'Database Design'],
-      github: 'https://github.com/GabrielGit10110/ProjetoLaboratorioBD',
-      demo: '',
-      image: ''
+      image: socketImg
     },
     {
       id: 4,
@@ -51,7 +55,7 @@ export const portfolio = {
       tech: ['Java', 'JavaFX', 'Gradle'],
       github: 'https://github.com/GabrielGit10110/ToDoListJAVAFX',
       demo: '',
-      image: ''
+      image: todoImg
     },
     {
       id: 5,
@@ -60,7 +64,7 @@ export const portfolio = {
       tech: ['Python', 'CLI', 'Scripting'],
       github: 'https://github.com/GabrielGit10110/SHIT_Counter',
       demo: '',
-      image: ''
+      image: shitCounterImg
     },
     {
       id: 6,
