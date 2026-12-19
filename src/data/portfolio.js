@@ -2,7 +2,7 @@ import farmaciaImg from '../assets/farmacia.png';
 import socketImg from '../assets/sockets_java.png';
 import guaraninImg from '../assets/guaranin.png';
 import todoImg from '../assets/todolist.png';
-import shitCounterImg from '../assets/shitcounter.png';
+import steamImg from '../assets/steamanalytics.png';
 import portfolioImg from '../assets/portfolio.png';
 
 export const portfolio = {
@@ -56,11 +56,11 @@ export const portfolio = {
     },
     {
       id: 5,
-      title: 'SHIT COUNTER',
-      description: 'A lightweight Python CLI tool that counts and categorizes suspicious job-listing patterns — a small exercise in text parsing and automation.',
-      tech: ['Python', 'CLI', 'Scripting'],
-      github: 'https://github.com/GabrielGit10110/SHIT_Counter',
-      image: shitCounterImg
+      title: "STEAM DATA ANALYZER",
+      description: "A Java CLI tool that processes 83k+ SteamCharts records — filtering games by year, month, average players, and name, with CSV export. A hands-on exercise in MVC architecture, Streams, and file I/O.",
+      tech: ["Java", "MVC", "Streams", "CSV", "CLI"],
+      github: "https://github.com/GabrielGit10110/SteamDataAnalyzer",
+      image: steamImg
     },
     {
       id: 6,
