@@ -28,7 +28,6 @@ export const portfolio = {
       description: 'REST API built with Kotlin and Spring Boot to combat digital addiction. JWT + Spring Security auth, user/mascot/app/URL management, usage history and goals, MySQL and Redis persistence, Swagger/OpenAPI docs.',
       tech: ['Kotlin', 'Spring Boot', 'Spring Security', 'JWT', 'MySQL', 'Redis'],
       github: 'https://github.com/Biel314/Guaranin',
-      demo: '',
       image: guaraninImg
     },
     {
@@ -37,7 +36,6 @@ export const portfolio = {
       description: 'Desktop CRUD system built with Java and JavaFX for managing a pharmacy\'s academic records. Full interface, validation, and persistence layer.',
       tech: ['Java', 'JavaFX', 'CRUD', 'Desktop'],
       github: 'https://github.com/GabrielGit10110/FarmaciaPopular',
-      demo: '',
       image: farmaciaImg 
     },
     {
@@ -46,7 +44,6 @@ export const portfolio = {
       description: 'Java socket experiments covering four network scenarios — connection handling, message exchange, and concurrency behavior.',
       tech: ['Java', 'Sockets', 'TCP', 'Concurrency'],
       github: 'https://github.com/GabrielGit10110/SocketsWithJava',
-      demo: '',
       image: socketImg
     },
     {
@@ -55,7 +52,6 @@ export const portfolio = {
       description: 'A simple task manager built with JavaFX and Gradle, focused on clean UI state and event-driven updates.',
       tech: ['Java', 'JavaFX', 'Gradle'],
       github: 'https://github.com/GabrielGit10110/ToDoListJAVAFX',
-      demo: '',
       image: todoImg
     },
     {
@@ -64,7 +60,6 @@ export const portfolio = {
       description: 'A lightweight Python CLI tool that counts and categorizes suspicious job-listing patterns — a small exercise in text parsing and automation.',
       tech: ['Python', 'CLI', 'Scripting'],
       github: 'https://github.com/GabrielGit10110/SHIT_Counter',
-      demo: '',
       image: shitCounterImg
     },
     {
@@ -73,7 +68,6 @@ export const portfolio = {
       description: 'This portfolio: a single-page React app following an editorial design system with a strict palette, flat geometry, and zero-radius components.',
       tech: ['React', 'Vite', 'CSS', 'Design System'],
       github: 'https://github.com/GabrielGit10110/New-Portfolio',
-      demo: '',
       image: portfolioImg
     }
   ]

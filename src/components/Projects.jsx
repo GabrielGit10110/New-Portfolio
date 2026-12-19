@@ -39,6 +39,14 @@ function Projects() {
   
   const displayTechs = sortedTechs.slice(0, 6).join(' • ').toUpperCase();
 
+  const handleImageError = (e) => {
+    e.target.style.display = 'none';
+    const placeholder = e.target.nextElementSibling;
+    if (placeholder) {
+      placeholder.style.display = 'flex';
+    }
+  }
+
   return (
     <section id="projects" className="projects-section">
       <div className="projects-container">
@@ -57,25 +65,14 @@ function Projects() {
                     alt={project.title}
                     className="project-image"
                     loading="lazy"
-                    onError={(e) => {
-                      e.target.style.display = 'none';
-                      const placeholder = e.target.nextElementSibling;
-                      if (placeholder) {
-                        placeholder.style.display = 'flex';
-                      }
-                    }}
+                    onError={handleImageError}
                   />
                 ) : (
                   <div className="project-image-placeholder">
                     <span>NO IMAGE</span>
                   </div>
                 )}
-                {!project.image && (
-                  <div className="project-image-placeholder" style={{ display: 'flex' }}>
-                    <span>NO IMAGE</span>
-                  </div>
-                )}
-              </div>
+             </div>
 
               <div className="project-content">
                 <p className="project-tech">
@@ -101,17 +98,7 @@ function Projects() {
                   >
                     VIEW CODE →
                   </a>
-                  {project.demo && (
-                    <a
-                      href={project.demo}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="project-link"
-                    >
-                      DEMO →
-                    </a>
-                  )}
-                </footer>
+              </footer>
               </div>
             </article>
           ))}

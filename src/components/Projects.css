@@ -118,7 +118,7 @@
 /* Imagem do projeto */
 .project-image-wrapper {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   border: 2px solid #fafef6;
   border-radius: 0;
   overflow: hidden;
