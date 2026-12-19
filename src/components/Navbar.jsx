@@ -29,7 +29,7 @@ export default function Navbar() {
           GABRIEL SILVA
         </a>
 
-        <nav className="navbar__links" id="navbar-links" role="menubar">
+        <nav className={`navbar__links ${isOpen ? 'navbar__links--open' : ''}`} id='navbar-links' role="menubar">
           {navLinks.map((link) => (
             <a
               key={link.href}
