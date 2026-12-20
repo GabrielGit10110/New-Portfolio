@@ -5,14 +5,16 @@ import './Hero.css';
 export default function Hero() {
   const {
     name = 'Gabriel Silva',
-    role = 'Software Engineer',
+    role = 'Software Engineer'
+  } = portfolio.meta;
+  const {
     bio = '',
     headline = '',
     overline = 'SOFTWARE ENGINEER / JAVA & KOTLIN',
     ctaPrimary = { label: 'VIEW PROJECTS', href: '#projects' },
     ctaSecondary = { label: 'CONTACT', href: 'mailto:gabriel.silva@email.com' },
     imageAlt = 'Gabriel Silva — Software Engineer'
-  } = portfolio;
+  } = portfolio.hero;
 
   const title = headline || `${name} — ${role}`;
 

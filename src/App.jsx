@@ -10,8 +10,8 @@ function App() {
       <Navbar />
       <main>
         <Hero />
-        <Projects />
         <About />
+        <Projects />
       </main>
     </>
   );

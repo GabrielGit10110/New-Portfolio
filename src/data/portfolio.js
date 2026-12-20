@@ -6,21 +6,37 @@ import steamImg from '../assets/steamanalytics.png';
 import portfolioImg from '../assets/portfolio.png';
 
 export const portfolio = {
-  name: 'Gabriel Silva',
-  role: 'Software Engineer',
-  bio: 'Software engineer focused on backend development with Java and Kotlin. I build scalable, well-tested applications, design relational databases, and explore full stack with React and TypeScript.',
-  headline: 'BUILDING ROBUST BACKENDS WITH JAVA, KOTLIN & CLEAN ARCHITECTURE.',
-  overline: 'SOFTWARE ENGINEER / JAVA & KOTLIN',
-  ctaPrimary: {
-    label: 'VIEW PROJECTS',
-    href: '#projects'
+  meta:{
+    name: 'Gabriel Silva',
+    role: 'Software Engineer',
   },
-  ctaSecondary: {
-    label: 'CONTACT',
-    href: 'mailto:gabriel.silva@email.com'
+  hero: {
+    bio: 'Software engineer focused on backend development with Java and Kotlin. I build scalable, well-tested applications, design relational databases, and explore full stack with React and TypeScript.',
+    headline: 'BUILDING ROBUST BACKENDS WITH JAVA, KOTLIN & CLEAN ARCHITECTURE.',
+    overline: 'SOFTWARE ENGINEER / JAVA & KOTLIN',
+    ctaPrimary: {
+      label: 'VIEW PROJECTS',
+      href: '#projects'
+    },
+    ctaSecondary: {
+      label: 'CONTACT',
+      href: 'mailto:gabriel.silva@email.com'
+    },
+    imageAlt: 'Gabriel Silva — Software Engineer',
   },
-  imageAlt: 'Gabriel Silva — Software Engineer',
-  about: 'I am a software engineer with a strong foundation in object-oriented programming, data structures, and relational databases. My core stack is Java and Kotlin, with hands-on experience in JavaFX, socket programming, JDBC/SQL, and Gradle-based projects. I am currently expanding into full stack development with React and TypeScript, aiming to build systems that connect clean backend architecture with thoughtful, functional interfaces.',
+  about: {
+    headline: 'ABOUT ME',
+    underline: 'GABRIEL SILVA - SOFTWARE ENGINEER',
+    description: 'I am a software engineer with a strong foundation in object-oriented programming, data structures, and relational databases. My core stack is Java and Kotlin, with hands-on experience in JavaFX, socket programming, JDBC/SQL, and Gradle-based projects. I am currently expanding into full stack development with React and TypeScript, aiming to build systems that connect clean backend architecture with thoughtful, functional interfaces.',
+    ctaPrimary: {
+      label: 'Github',
+      href: ''
+    },
+    ctaSecondary: {
+      label: 'Email',
+      href: ''
+    }
+  },
   projects: [
     {
       id: 1,
