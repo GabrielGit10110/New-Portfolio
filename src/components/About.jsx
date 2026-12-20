@@ -19,25 +19,19 @@ export default function About() {
   return (
     <section id="about" className="about">
       <div className="about__grid">
+        <div className="about__media">
+          <figure className="about__figure">
+           <figcaption className="about__caption">FIG. 02 — IT'S ME!</figcaption>
+          </figure>
+        </div>
         <div className="about__content">
           <h1 className="about__title">{title.toUpperCase()}</h1>
           <p className="about__underline">{underline}</p>
           <p className="about__description">{description}</p>
           <div className="about__cta-group">
-            <a href={ctaPrimary.href} className="about__btn about__btn--primary">
-              {ctaPrimary.label}
-            </a>
-            <a href={ctaSecondary.href} className="about__btn about__btn--secondary">
-              {ctaSecondary.label}
-            </a>
-          </div>
+         </div>
         </div>
-        <div className="about__media">
-          <figure className="about__figure">
-           <figcaption className="about__caption">FIG. 01 — BUILD & DEPLOY</figcaption>
-          </figure>
-        </div>
-      </div>
+     </div>
     </section>
   );
 }
