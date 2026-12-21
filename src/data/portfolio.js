@@ -4,6 +4,7 @@ import guaraninImg from '../assets/guaranin.png';
 import todoImg from '../assets/todolist.png';
 import steamImg from '../assets/steamanalytics.png';
 import portfolioImg from '../assets/portfolio.png';
+import logoImg from '../assets/logo.webp'
 
 export const portfolio = {
   meta:{
@@ -35,7 +36,8 @@ export const portfolio = {
     ctaSecondary: {
       label: 'Email',
       href: ''
-    }
+    },
+    image: logoImg
   },
   projects: [
     {

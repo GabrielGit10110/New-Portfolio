@@ -11,7 +11,8 @@ export default function About() {
     underline = 'GABRIEL SILVA - SOFTWARE ENGINEER',
     description = 'Lorem ipsum dolor',
     ctaPrimary = { label: 'VIEW PROJECTS', href: '#projects' },
-    ctaSecondary = { label: 'CONTACT', href: 'mailto:gabriel.silva@email.com' }
+    ctaSecondary = { label: 'CONTACT', href: 'mailto:gabriel.silva@email.com' },
+    image = ''
   } = portfolio.about;
 
   const title = headline || `${name} — ${role}`;
@@ -21,6 +22,7 @@ export default function About() {
       <div className="about__grid">
         <div className="about__media">
           <figure className="about__figure">
+            <img src={image} ></img>
            <figcaption className="about__caption">FIG. 02 — IT'S ME!</figcaption>
           </figure>
         </div>
