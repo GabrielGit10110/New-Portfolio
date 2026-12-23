@@ -29,6 +29,10 @@ export default function Navbar() {
           GABRIEL SILVA
         </a>
 
+        {isOpen && (
+          <div className="navbar__backdrop" onClick={closeMenu} aria-hidden="true" />
+        )}
+
         <nav className={`navbar__links ${isOpen ? 'navbar__links--open' : ''}`} id='navbar-links' role="menubar">
           {navLinks.map((link) => (
             <a
@@ -64,9 +68,6 @@ export default function Navbar() {
         </button>
       </div>
 
-      {isOpen && (
-        <div className="navbar__backdrop" onClick={closeMenu} aria-hidden="true" />
-      )}
-    </header>
+   </header>
   );
 }
