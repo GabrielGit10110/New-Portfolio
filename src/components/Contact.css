@@ -18,10 +18,12 @@
 /* Cabeçalho da seção */
 .contact__header {
   display: flex;
+  flex-direction: column;
   justify-content: center;
-  align-items: baseline;
+  align-items: center;
+  gap: 16px;
   padding-bottom: 12px;
-  margin-bottom: 32px;
+  margin-bottom: 48px;
 }
 
 .contact__title {
@@ -38,22 +40,23 @@
 
 .contact__subtitle {
   font-family: 'Work Sans', -apple-system, 'Segoe UI', Helvetica, sans-serif;
-  font-size: 11px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
+  font-size: 18px;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: normal;
+  line-height: 1.6;
   color: #818086;
   margin: 0;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  max-width: 60%;
+  max-width: 60ch;
+  white-space: normal;
+  overflow: visible; 
+  text-overflow: clip
 }
 
 .contact__grid {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  gap: 1rem;
+  gap: -1rem;
   padding: 0rem 10rem 0rem 10rem;
   align-items: center;
   justify-items: center;

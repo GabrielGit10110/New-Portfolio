@@ -15,7 +15,10 @@ export default function Skills() {
       <div className="skills__container">
         <header className="skills__header">
           <h2 className="skills__title">SKILLS</h2>
-          <h1 className="skills__underline">COMPETENCIES</h1>
+          <h1 className="skills__underline">
+            Three fronts I work across every day: automation,
+            development, and the fundamentals that keep both honest.
+          </h1>
         </header>
       </div>
 

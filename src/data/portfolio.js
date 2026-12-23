@@ -12,8 +12,8 @@ export const portfolio = {
     role: 'Software Engineer',
   },
   hero: {
-    bio: 'Software engineer focused on backend development with Java and Kotlin. I build scalable, well-tested applications, design relational databases, and explore full stack with React and TypeScript.',
-    headline: 'BUILDING ROBUST BACKENDS WITH JAVA, KOTLIN & CLEAN ARCHITECTURE.',
+    bio: 'Analysis and Systems Development student at FATEC and IT intern at Metrô de São Paulo. I build backend applications with Java and Python, automate workflows with Power Platform, and turn messy data into clear reports. I care about clean code, solid data structures, and solutions that actually make someone\'s day easier.',
+    headline: 'BUILDING RELIABLE SYSTEMS — FROM BACKEND TO AUTOMATION.',
     overline: 'SOFTWARE ENGINEER / JAVA & KOTLIN',
     ctaPrimary: {
       label: 'VIEW PROJECTS',
@@ -28,7 +28,7 @@ export const portfolio = {
   about: {
     headline: 'ABOUT ME',
     underline: 'GABRIEL SILVA - SOFTWARE ENGINEER',
-    description: 'I am a software engineer with a strong foundation in object-oriented programming, data structures, and relational databases. My core stack is Java and Kotlin, with hands-on experience in JavaFX, socket programming, JDBC/SQL, and Gradle-based projects. I am currently expanding into full stack development with React and TypeScript, aiming to build systems that connect clean backend architecture with thoughtful, functional interfaces.',
+    description: 'I\'m Gabriel, a developer who enjoys understanding how systems work under the hood — and then making them work better. My background is in Java, Python, and relational databases: object-oriented design, data structures, and SQL are the tools I reach for first. At the Metrô de São Paulo, I apply that foundation to real problems — automating data flows with Power Automate, building low-code apps in Power Apps, and shaping content governance on SharePoint. Outside of work, I\'m studying Analysis and Systems Development at FATEC and building small projects to sharpen my backend and data skills. I\'m currently expanding into full-stack work with React and TypeScript.',
     ctaPrimary: {
       label: 'Github',
       href: ''
@@ -67,7 +67,7 @@ export const portfolio = {
     {
       id: 4,
       title: 'JAVAFX TODO APP',
-      description: 'A simple task manager built with JavaFX and Gradle, focused on clean UI state and event-driven updates.',
+      description: 'A desktop task manager built with JavaFX and Gradle. I used it to practice event-driven UI updates and keeping state predictable — small app, but it taught me a lot about separating UI from logic.',
       tech: ['Java', 'JavaFX', 'Gradle'],
       github: 'https://github.com/GabrielGit10110/ToDoListJAVAFX',
       image: todoImg
@@ -75,7 +75,7 @@ export const portfolio = {
     {
       id: 5,
       title: "STEAM DATA ANALYZER",
-      description: "A Java CLI tool that processes 83k+ SteamCharts records — filtering games by year, month, average players, and name, with CSV export. A hands-on exercise in MVC architecture, Streams, and file I/O.",
+      description: "A CLI tool that reads 83k+ SteamCharts records and lets you filter games by year, month, average players, or name. It exports clean CSVs and helped me get comfortable with streams, file I/O, and data shaping in Java.",
       tech: ["Java", "MVC", "Streams", "CSV", "CLI"],
       github: "https://github.com/GabrielGit10110/SteamDataAnalyzer",
       image: steamImg
@@ -83,7 +83,7 @@ export const portfolio = {
     {
       id: 6,
       title: 'PORTFOLIO (THIS SITE)',
-      description: 'This portfolio: a single-page React app following an editorial design system with a strict palette, flat geometry, and zero-radius components.',
+      description: 'A single-page React app with an editorial design system: strict palette, flat geometry, and zero-radius components. Built to present backend and automation work without the usual template look.',
       tech: ['React', 'Vite', 'CSS', 'Design System'],
       github: 'https://github.com/GabrielGit10110/New-Portfolio',
       image: portfolioImg
