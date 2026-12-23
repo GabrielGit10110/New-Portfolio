@@ -1,5 +1,5 @@
 import { portfolio } from '../data/portfolio';
-import { ASCII_ART } from './asciiArt';
+import { ASCII_HERO } from './asciiArt';
 import './Hero.css';
 
 export default function Hero() {
@@ -37,7 +37,7 @@ export default function Hero() {
         <div className="hero__media">
           <figure className="hero__figure">
             <pre class="ascii-art" aria-label="Arquitetura backend em Java e Kotlin">
-              {ASCII_ART}
+              {ASCII_HERO}
             </pre>
             <figcaption className="hero__caption">FIG. 01 — BUILD & DEPLOY</figcaption>
           </figure>

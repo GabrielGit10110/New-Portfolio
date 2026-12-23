@@ -1,4 +1,5 @@
-export const ASCII_ART = 
+// FIG. 01 BUILD & DEPLOY
+export const ASCII_HERO = 
 `
 ╔═══════════════════════════════════════════════════════════════════════╗
 ║  ~/workspace/backend-core                      ● ○ ○     [build: OK]  ║
@@ -26,4 +27,85 @@ export const ASCII_ART =
 ║                                                                       ║
 ║  01 ARCHITECTURE   02 CLEAN CODE   03 SCALABILITY   04 RELIABILITY    ║
 ╚═══════════════════════════════════════════════════════════════════════╝
+`;
+
+// FIG. 03 — AUTOMATION & LOW-CODE
+export const ASCII_AUTOMATION = `
+╔════════════════════════════════════════════╗
+║ ~/power-platform       ● ○ ○   [flow: LIVE]║
+╠════════════════════════════════════════════╣
+║                                            ║
+║  ┌──────────┐ ┌──────────┐ ┌──────────┐    ║
+║  │POWER APPS│ │PWR AUTO  │ │ POWER BI │    ║
+║  │[Low-Code]│ │[Workflow]│ │[Dashbrds]│    ║
+║  └────┬─────┘ └────┬─────┘ └────┬─────┘    ║
+║       └──────┬─────┴──────┬─────┘          ║
+║              ▼            ▼                ║
+║       ┌──────────────────────────┐         ║
+║       │    SHAREPOINT / M365     │         ║
+║       │ [Teams] [Planner] [Excel]│         ║
+║       └────────────┬─────────────┘         ║
+║                    │                       ║
+║  ┌─────────────────┴───────────────────┐   ║
+║  │ $ flow run --forum-agil             │   ║
+║  │ [INFO] Processing time: -75%        │   ║
+║  │ [INFO] Governance: OK               │   ║
+║  └─────────────────────────────────────┘   ║
+║                                            ║
+║ 01 AUTOMATION 02 LOW-CODE 03 ANALYTICS     ║
+╚════════════════════════════════════════════╝
+`;
+
+// FIG. 04 — DEVELOPMENT
+export const ASCII_DEVELOPMENT = `
+╔════════════════════════════════════════════╗
+║ ~/dev-core             ● ○ ○   [build: OK] ║
+╠════════════════════════════════════════════╣
+║                                            ║
+║  ┌──────────┐ ┌──────────┐ ┌──────────┐    ║
+║  │   JAVA   │ │  PYTHON  │ │   SQL    │    ║
+║  │[POO/JDBC]│ │[Pandas]  │ │[MySQL]   │    ║
+║  └────┬─────┘ └────┬─────┘ └────┬─────┘    ║
+║       └──────┬─────┴──────┬─────┘          ║
+║              ▼            ▼                ║
+║       ┌──────────────────────────┐         ║
+║       │     TOOLS & RUNTIME      │         ║
+║       │  [Git] [Docker] [ IDE ]  │         ║
+║       └────────────┬─────────────┘         ║
+║                    │                       ║
+║  ┌─────────────────┴───────────────────┐   ║
+║  │ $ git commit -m "feat: server mt"   │   ║
+║  │ [INFO] 3 projects built, 0 warnings │   ║
+║  │ [INFO] Steam · Protocol · ServerMT  │   ║
+║  └─────────────────────────────────────┘   ║
+║                                            ║
+║ 01 JAVA     02 PYTHON   03 SQL/DB          ║
+╚════════════════════════════════════════════╝
+`;
+
+// FIG. 05 — METHODOLOGIES
+export const ASCII_METHODOLOGIES = `
+╔════════════════════════════════════════════╗
+║ ~/engineering          ● ○ ○   [sprint: ON]║
+╠════════════════════════════════════════════╣
+║                                            ║
+║  ┌──────────┐ ┌──────────┐ ┌──────────┐    ║
+║  │   OOP    │ │  DATA    │ │RELATIONAL│    ║
+║  │[Abstrac.]│ │[Structs] │ │[Normal.] │    ║
+║  └────┬─────┘ └────┬─────┘ └────┬─────┘    ║
+║       └──────┬─────┴──────┬─────┘          ║
+║              ▼            ▼                ║
+║       ┌──────────────────────────┐         ║
+║       │     AGILE DELIVERY       │         ║
+║       │ [Sprint] [Kanban] [Rev.] │         ║
+║       └────────────┬─────────────┘         ║
+║                    │                       ║
+║  ┌─────────────────┴───────────────────┐   ║
+║  │ $ sprint status --continuous        │   ║
+║  │ [INFO] Automation & governance: ON  │   ║
+║  │ [INFO] Iteration: continuous        │   ║
+║  └─────────────────────────────────────┘   ║
+║                                            ║
+║ 01 OOP      02 STRUCTS  03 DB   04 AGILE   ║
+╚════════════════════════════════════════════╝
 `;

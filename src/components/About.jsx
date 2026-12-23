@@ -22,7 +22,7 @@ export default function About() {
       <div className="about__grid">
         <div className="about__media">
           <figure className="about__figure">
-            <img src={image} ></img>
+            <img className="about__image" src={image} ></img>
            <figcaption className="about__caption">FIG. 02 — IT'S ME!</figcaption>
           </figure>
         </div>

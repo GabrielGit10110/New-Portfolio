@@ -1,7 +1,6 @@
 .about {
   background-color: #e3e3ef;
   padding: 64px 24px;
-  border-bottom: 2px solid #323554;
 }
 
 .about__grid {
@@ -50,20 +49,6 @@
   display: flex;
   gap: 16px;
   flex-wrap: wrap;
-}
-
-.about__btn {
-  font-family: 'Work Sans', -apple-system, 'Segoe UI', Helvetica, sans-serif;
-  font-weight: 700;
-  font-size: 14px;
-  line-height: 1;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  text-decoration: none;
-  padding: 12px 24px;
-  border: 2px solid;
-  border-radius: 0;
-  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
 }
 
 .about__media {
@@ -130,5 +115,10 @@
   .about__figure {
     max-width: 100%;
     aspect-ratio: 4 / 3;
+  }
+
+  .about__image {
+    max-width: 60%;
+    aspect-ratio: 4 / 5;   /* ou 3 / 2 — mais espaço p/ o ASCII */
   }
 }
