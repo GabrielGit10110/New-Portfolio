@@ -121,8 +121,9 @@
   background:
     radial-gradient(circle at 50% 40%, rgba(190, 58, 254, 0.08), transparent 70%),
     #1e2035;
-  font-family: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+  font-family: "JetBrains Mono NL", "Fira Code", ui-monospace, monospace;
   font-size: clamp(6px, 0.75vw, 9.5px);   /* ~9.5px em 1440px → cabe 78 colunas */
+
   line-height: 1.25;
   white-space: pre;
   overflow: hidden;
@@ -173,5 +174,13 @@
   .hero__figure {
     max-width: 100%;
     aspect-ratio: 4 / 3;
+    container-type: inline-size;
+  }
+
+  .ascii-art {
+    font-size: clamp(5px, 1.9cqw, 11px);
+    padding: 12px 8px 34px;
+    overflow: hidden;
+
   }
 }
