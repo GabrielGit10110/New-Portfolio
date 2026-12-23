@@ -1,0 +1,114 @@
+.contact__section {
+  background-color: #323554;
+  color: #fafef6;
+  padding: 64px 24px;
+}
+
+@media (min-width: 1025px) {
+  .contact__section {
+    padding: 96px 24px;
+  }
+}
+
+.contact__container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* Cabeçalho da seção */
+.contact__header {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  padding-bottom: 12px;
+  margin-bottom: 32px;
+}
+
+.contact__title {
+  font-family: 'Archivo Black', Impact, 'Arial Black', sans-serif;
+  font-weight: 400;
+  font-size: clamp(38px, 5vw, 56px);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  color: #fafef6;
+  margin: 0 0 5px;
+  max-width: 14ch;
+}
+
+.contact__subtitle {
+  font-family: 'Work Sans', -apple-system, 'Segoe UI', Helvetica, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #818086;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 60%;
+}
+
+.contact__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+  padding: 0rem 10rem 0rem 10rem;
+  align-items: center;
+  justify-items: center;
+}
+
+.contact__icon {
+  color: #fafef6;
+}
+
+.email__container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.contact__email {
+  color: #fafef6;
+}
+
+@media (max-width: 768px) {
+  .contact__header {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .contact__subtitle {
+    max-width: 100%;
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .contact__grid {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact__grid {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+  }
+  
+  .contact__section {
+    padding: 48px 16px;
+  }
+}
+
+/* Garantir que não há border-radius ou box-shadow em nenhum elemento */
+.contact__section *,
+.contact__section *::before,
+.contact__section *::after {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
