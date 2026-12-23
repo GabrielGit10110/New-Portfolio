@@ -1,6 +1,6 @@
 .skills {
   background-color: #e3e3ef;
-  padding: 64px 24px;
+  padding: 40px 24px;
   border-bottom: 2px solid #323554;
 }
 
@@ -21,7 +21,7 @@
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: #be3afe;
-  margin: 0 0 16px;
+  margin: 0 0 -10px;
 }
 
 .skills__header {
