@@ -12,7 +12,7 @@ export default function Hero() {
     headline = '',
     overline = 'SOFTWARE ENGINEER / JAVA & KOTLIN',
     ctaPrimary = { label: 'VIEW PROJECTS', href: '#projects' },
-    ctaSecondary = { label: 'CONTACT', href: 'mailto:gabriel.silva@email.com' },
+    ctaSecondary = { label: 'CONTACT', href: 'mailto:gabrieldeoliveiralimasilva@email.com' },
     imageAlt = 'Gabriel Silva — Software Engineer'
   } = portfolio.hero;
 

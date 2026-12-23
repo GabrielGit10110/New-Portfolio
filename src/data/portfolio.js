@@ -21,7 +21,7 @@ export const portfolio = {
     },
     ctaSecondary: {
       label: 'CONTACT',
-      href: 'mailto:gabriel.silva@email.com'
+      href: 'mailto:gabrieldeoliveiralimasilva@gmail.com'
     },
     imageAlt: 'Gabriel Silva — Software Engineer',
   },
