@@ -167,10 +167,6 @@
     font-size: 18px;
   }
 
-  .hero__media {
-    order: -1;
-  }
-
   .hero__figure {
     max-width: 100%;
     aspect-ratio: 4 / 3;
