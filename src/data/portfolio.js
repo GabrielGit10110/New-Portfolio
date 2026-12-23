@@ -4,7 +4,7 @@ import guaraninImg from '../assets/guaranin.png';
 import todoImg from '../assets/todolist.png';
 import steamImg from '../assets/steamanalytics.png';
 import portfolioImg from '../assets/portfolio.png';
-import logoImg from '../assets/logo.webp'
+import logoImg from '../assets/logo_gabs.svg'
 
 export const portfolio = {
   meta:{
